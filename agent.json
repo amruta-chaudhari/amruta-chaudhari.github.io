@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "name": "Amruta Chaudhari",
+  "url": "https://amruta.tech",
+  "email": "amrutabchaudhari13@gmail.com",
+  "location": "Redmond, WA",
+  "availability": "Open to new roles in software engineering, data and AI, including forward deployed and solutions work",
+  "positioning": "Software, data and AI, plus customer-facing technical work",
+  "profiles": {
+    "github": "https://github.com/amruta-chaudhari",
+    "linkedin": "https://www.linkedin.com/in/amrutac13/",
+    "resume": "https://amruta.tech/Resume_Amruta_Chaudhari.pdf"
+  },
+  "education": [
+    {
+      "degree": "M.S. Computer Science",
+      "institution": "Binghamton University, SUNY",
+      "period": "Aug 2023 – Aug 2025",
+      "gpa": "3.77/4.00"
+    },
+    {
+      "degree": "B.E. Computer Engineering",
+      "institution": "Savitribai Phule Pune University",
+      "period": "Aug 2014 – May 2018",
+      "gpa": "3.74/4.00"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Medigenix Health",
+      "role": "Data Analyst",
+      "period": "Sep 2026 – Present",
+      "highlights": [
+        "Turn messy operational data into clean datasets teams can trust.",
+        "Build dashboards and KPI views that guide operational decisions.",
+        "Spot repetitive reporting bottlenecks and map where AI automation fits."
+      ]
+    },
+    {
+      "company": "Watson Career & Alumni Services, Binghamton University",
+      "role": "Software Engineering Intern",
+      "period": "Oct 2025 – Sep 2026",
+      "highlights": [
+        "Built ResumeGuideAI end-to-end with 7 swappable AI scoring engines behind one output contract.",
+        "Engineered async Redis/Bull queues, multi-provider LLM routing, and token/cost/latency analytics.",
+        "Tested with Jest, Vitest, and Playwright; deployed on Docker and Kubernetes. Finished user testing, then handed to the next intern team."
+      ]
+    },
+    {
+      "company": "Glider AI",
+      "role": "Technical Client Onboarding Specialist",
+      "period": "Jun 2022 – Jul 2023",
+      "highlights": [
+        "Led technical onboarding for enterprise hiring teams from kickoff to live AI-proctored assessments.",
+        "Troubleshot setup and integration issues with engineering and built repeatable playbooks."
+      ]
+    },
+    {
+      "company": "Datalekt",
+      "role": "Software Developer",
+      "period": "Jan 2022 – May 2022",
+      "highlights": [
+        "Built backend APIs, data workflows, and web UI features on a small remote startup team.",
+        "Debugged application and integration issues directly in production code."
+      ]
+    },
+    {
+      "company": "TMF Group",
+      "role": "IT Systems Engineer",
+      "period": "Jul 2018 – Nov 2021",
+      "highlights": [
+        "Supported global Windows 10 rollout and endpoint packaging; updated Selenium automation scripts for HR and payroll products.",
+        "Owned enterprise client onboarding across dev, QA, and support teams.",
+        "Earned 3x Monthly Above & Beyond awards and Quarterly Special Recommendation Awards."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "resumeguideai",
+      "name": "ResumeGuideAI",
+      "url": "https://resume.amruta.tech",
+      "status": "Finished user testing, then handed to the next intern team",
+      "stack": ["TypeScript", "React 18", "Express 5", "Prisma", "PostgreSQL", "Redis", "Bull", "Docker", "Kubernetes"],
+      "summary": "Full-stack AI career platform with 7 pluggable scoring engines, async queues, multi-provider LLM routing, and admin analytics."
+    },
+    {
+      "id": "walmart-invoice-exporter",
+      "name": "Walmart Invoice Exporter",
+      "url": "https://chromewebstore.google.com/detail/walmart-spreadsheet-invoi/bndkihecbbkoligeekekdgommmdllfpe",
+      "github": "https://github.com/amruta-chaudhari/Walmart-Invoice-Exporter",
+      "status": "Independent project · Co-built with another developer · 153 commits",
+      "stack": ["JavaScript", "Manifest V3", "ExcelJS", "Playwright"],
+      "summary": "Published Chrome extension converting Walmart order history into Excel, CSV, JSON, PDF, and a private on-device spending dashboard."
+    },
+    {
+      "id": "ai-trend-analysis",
+      "name": "AI & ChatGPT Trend Analysis",
+      "github": "https://github.com/amruta-chaudhari/Meme-Trend-Analysis-System",
+      "status": "Academic project · Jul 2024 – Dec 2024",
+      "stack": ["Python", "Apache Airflow", "Apache Spark", "AWS EC2", "AWS S3", "Terraform"],
+      "summary": "Data pipeline analyzing 2M+ Reddit and 4chan posts for AI sentiment, engagement, and platform trends."
+    }
+  ]
+}

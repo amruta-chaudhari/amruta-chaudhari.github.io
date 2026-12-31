@@ -1,0 +1,28 @@
+# Amruta Chaudhari
+
+> Software, data and AI, plus customer-facing technical work. Based in Redmond, WA. Builds software end to end and stays close to the people using it.
+
+## Summary
+- Name: Amruta Chaudhari
+- Location: Redmond, WA
+- Email: amrutabchaudhari13@gmail.com
+- Website: https://amruta.tech
+- GitHub: https://github.com/amruta-chaudhari
+- LinkedIn: https://www.linkedin.com/in/amrutac13/
+- Status: Open to new roles in software engineering, data and AI, including forward deployed and solutions work.
+
+## Education
+- M.S. Computer Science, Binghamton University, SUNY (Aug 2023 – Aug 2025) — GPA 3.77 / 4.00
+- B.E. Computer Engineering, Savitribai Phule Pune University (Aug 2014 – May 2018) — GPA 3.74 / 4.00
+
+## Experience
+- **Medigenix Health** — Data Analyst (Sep 2026 – Present): Clean, validate, and analyze operational datasets to track KPIs and spot bottlenecks early; build dashboards and clear reporting for operational decision-making.
+- **Watson Career & Alumni Services, Binghamton University** — Software Engineering Intern (Oct 2025 – Sep 2026): Built ResumeGuideAI end-to-end (Express 5, React 18, TypeScript, Prisma, PostgreSQL, Redis/Bull queue, 7 pluggable AI scoring engines, multi-provider LLM routing, Jest/Vitest/Playwright, Docker, Kubernetes), finished user testing, then handed to the next intern team.
+- **Glider AI** — Technical Client Onboarding Specialist (Jun 2022 – Jul 2023): Led technical onboarding for enterprise hiring teams, configuring assessments, proctoring rules, and access from kickoff to launch; troubleshot setup and integration issues with engineering.
+- **Datalekt** — Software Developer (Jan 2022 – May 2022): Built backend APIs, data workflows, and web UI features remotely for an early-stage startup; debugged application and integration issues in production code.
+- **TMF Group** — IT Systems Engineer (Jul 2018 – Nov 2021): Supported global Windows 10 rollout and endpoint packaging across international offices; updated Selenium automation scripts for HR and payroll products; ran enterprise client onboarding. Earned 3x Monthly Above & Beyond awards and Quarterly Special Recommendation Awards.
+
+## Selected Projects
+1. **ResumeGuideAI** (https://resume.amruta.tech) — Full-stack AI career platform with 7 pluggable scoring engines behind one output contract, Redis/Bull async queues, multi-provider LLM routing (OpenRouter, OpenAI, Anthropic, Gemini), admin token/cost/latency analytics, Jest/Vitest/Playwright tests, and Kubernetes deployment.
+2. **Walmart Invoice Exporter** (https://github.com/amruta-chaudhari/Walmart-Invoice-Exporter) — Independent project, not tied to an employer. Published Chrome extension co-built with another developer, with 153 commits from Amruta. Exports Walmart order history to Excel, CSV, JSON, PDF, and a private on-device spending dashboard.
+3. **AI & ChatGPT Trend Analysis** (https://github.com/amruta-chaudhari/Meme-Trend-Analysis-System) — Academic data pipeline processing 2M+ Reddit and 4chan posts with Python, Apache Airflow, Apache Spark, AWS EC2/S3, and Terraform to track AI sentiment and engagement trends.
